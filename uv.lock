@@ -596,12 +596,12 @@ wheels = [
 
 [[package]]
 name = "pex"
-version = "2.107.1"
+version = "2.107.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/74/26/bd9649012aedd3609786aab1ed410cd40783ffb6eba62467829de946f274/pex-2.107.1.tar.gz", hash = "sha256:15244bfe81b03cee50a3b00185f1afa16f91a291405cef8fd13a4317e5fe5213", size = 5467359, upload-time = "2026-11-06T12:41:43.825Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8f/3c/143968a681eeb1e77e2a1d54b153173ea5dd601db897e19740a40447c8bb/pex-2.107.3.tar.gz", hash = "sha256:a4cad5790958662482fcd9aea84acc1a1138f148f7ba308a112bc0cad11dd212", size = 5464219, upload-time = "2026-11-30T02:34:44.827Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1b/0f/44e03885ca153d4835ca523da3bbbc49044234f1e5d46a952e5c4451f30a/pex-2.107.1-py2.py35.py36.py37.py38.py39.py310.py311-none-any.whl", hash = "sha256:a91a85f0db90db54eac191ce5282d684dce7d8959fc1480c18314ba1d36a1bac", size = 4138444, upload-time = "2026-11-06T12:41:38.679Z" },
-    { url = "https://files.pythonhosted.org/packages/7a/3e/96a57155bd5f786ae73d73786a071a871cd5ff46c2f88287a4d8eaaf660e/pex-2.107.1-py3.py312-none-any.whl", hash = "sha256:3afcefb2cf6b0752e110540de4b7a4c3684b5429a13a15d58f8c6559b749095b", size = 1957218, upload-time = "2026-11-06T12:41:41.593Z" },
+    { url = "https://files.pythonhosted.org/packages/63/19/641aab7b9e35349b44ed48ffed2dce7e30bbb6f720af93c24e3f38337d52/pex-2.107.3-py2.py35.py36.py37.py38.py39.py310.py311-none-any.whl", hash = "sha256:e860ad1aebc5cfd4a76ef144563e925ba23979637b984c7cc9cddfc44adc271b", size = 4131474, upload-time = "2026-11-30T02:34:40.579Z" },
+    { url = "https://files.pythonhosted.org/packages/e9/f0/c85d1bd0b14369229988904e553e2572dd20410a0f79c00b7c992c707d96/pex-2.107.3-py3.py312-none-any.whl", hash = "sha256:b79ae8cbdb7d54b4786a2ff84b89594cd0d250d9f3f5e71fe2b66c47c55b8a22", size = 1957412, upload-time = "2026-11-30T02:34:42.756Z" },
 ]
 
 [[package]]
