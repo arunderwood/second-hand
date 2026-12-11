@@ -1,6 +1,9 @@
 version: 2
 # A release younger than the cooldown is skipped, which leaves time for a
 # compromised or broken one to be yanked. Security updates ignore it.
+#
+# Minor and patch bumps share one PR per group. Majors stay ungrouped so each
+# breaking change gets its own PR and its own CI run.
 updates:
   - package-ecosystem: "uv"
     cooldown:
@@ -8,6 +11,14 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    groups:
+      runtime:
+        dependency-type: "production"
+        update-types: ["minor", "patch"]
+      # Every [dependency-groups] entry (dev, build, browser) counts as development.
+      dev-tools:
+        dependency-type: "development"
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: "github-actions"
     cooldown:
@@ -15,6 +26,10 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    groups:
+      actions:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: "docker"
     cooldown:
